@@ -1,0 +1,13 @@
+# Root-level ignore rules
+.vscode/
+.idea/
+.DS_Store
+
+# Ignore dependencies at the root level just in case
+node_modules/
+vendor/
+
+# Ignore env files at the root level
+.env
+.env.*
+!.env.example

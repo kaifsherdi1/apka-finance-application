@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-slate-100 font-sans antialiased selection:bg-brand selection:text-black;
+    background-color: #0A0A0F;
+  }
+
+  /* Custom Premium Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0D0D12;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #232332;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C8F000;
+  }
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  @apply bg-background-card/80 backdrop-blur-md border border-border rounded-xl;
+}
+
+.glass-panel-hover {
+  @apply transition-all duration-300 hover:border-brand/30 hover:shadow-brand;
+}
+
+/* Gauge Animation Definitions */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
